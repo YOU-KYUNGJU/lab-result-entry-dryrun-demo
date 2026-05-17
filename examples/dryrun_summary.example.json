@@ -1,0 +1,38 @@
+﻿{
+  "project": "lab-result-entry-dryrun-demo",
+  "mode": "dry-run",
+  "target": {
+    "entry_no_masked": "LA*****01",
+    "item_name": "pH",
+    "sample_no": "#1",
+    "result_field_name": "RESULT1"
+  },
+  "policy": {
+    "commit_enabled": false,
+    "write_operation_enabled": false,
+    "submit_sent": false,
+    "allowed_changed_fields": ["RESULT1"]
+  },
+  "current_server_state": {
+    "RESULT1": {
+      "decoded": "6.9",
+      "raw_transport": "6.9"
+    }
+  },
+  "planned_update": {
+    "current_result1": "6.9",
+    "planned_result1": "6.8",
+    "transport_changed_fields": ["RESULT1"],
+    "protected_transport_diff": [
+      {"field": "BARO_VALUE", "changed": false},
+      {"field": "DTL_ITEM_NM", "changed": false},
+      {"field": "REMARK_KO", "changed": false},
+      {"field": "REMARK_EN", "changed": false},
+      {"field": "REMARK_JP", "changed": false}
+    ]
+  },
+  "result": {
+    "status": "dry_run",
+    "message": "No write or submit action was performed."
+  }
+}
